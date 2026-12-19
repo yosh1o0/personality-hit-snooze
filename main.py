@@ -1,7 +1,9 @@
+"""Print the late-to-work excuse entry."""
+
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "My alarm worked perfectly; it was my personality that hit snooze for forty minutes, then booked a follow-up meeting to discuss why."
+ENTRY_TEXT = "My alarm worked perfectly; my personality hit snooze for forty minutes, then booked a follow-up meeting to discuss why I was late."
 
 assert 1 <= len(ENTRY_TEXT) <= 160
 assert "\n" not in ENTRY_TEXT
