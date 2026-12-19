@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "My alarm worked perfectly; it was my personality that hit snooze for forty minutes and then scheduled a follow-up meeting about it."
+ENTRY_TEXT = "My alarm worked perfectly; it was my personality that hit snooze for forty minutes, then booked a follow-up meeting to discuss why."
 
 assert 1 <= len(ENTRY_TEXT) <= 160
 assert "\n" not in ENTRY_TEXT
